@@ -1,15 +1,13 @@
 Hallo,
 
 im Rahmen meines Smart Homes mit **Home Assistant** löse ich immer wieder Probleme, die ich gerne mit allen teilen möchte.
-Neben dem WLAN spannt sich ein Zigbee- und Thread-Netzwerk durch unser Haus. Dabei versuche ich mich auf das Zigbee-Netzwerk zu konzentrieren,
-um dieses zu stärken. Als Geräte sind viele Geräte von Shelly und Aqara und ein paar von Sonoff im Haus verteilt.
-Alles ist Open Source und darf gerne genutzt, angepasst und verbessert werden.
+Neben dem WLAN spannt sich ein Zigbee- und Thread-Netzwerk durch unser Haus, wobei der Fokus auf dem Zigbee-Netzwerk liegt.
+Im Haus sind viele Geräte von Shelly (vor allem für Rolladen) und Aqara (Fenstersensoren) und ein paar von Sonoff (Licht) verteilt.
+Meine Sachen sind Open Source und dürfen gerne genutzt, angepasst und verbessert werden.
 
-#### 🧩 Home-Assistant-Apps
+#### 🧩 Apps
 
-| App | Beschreibung |
-|---|---|
-| [Device Manager](https://github.com/macpo-homelab/ha-apps/tree/main/device_manager) | Shelly-Geräte (Gen2–Gen4) übernehmen, feste IP per Kea-DHCP in OPNsense reservieren, Firmware aktualisieren, HTTPS-Zertifikate der eigenen CA installieren und Gen4-Zigbee-Geräte über Zigbee2MQTT aktualisieren. |
+[Device Manager](https://github.com/macpo-homelab/ha-apps/tree/main/device_manager) - Neue Shelly-Geräte einrichten (IP in OPNsense reservieren, Firmware aktualisieren, HTTPS-Zertifikate installieren) und Firmware für Zigbee-Geräte aktualisieren. |
 
 App-Repository in Home Assistant hinzufügen:
 
@@ -23,15 +21,23 @@ Fertige Automationen zum Importieren mit einem Klick findest du in
 #### 🤝 Mitmachen
 
 Fehler gefunden oder eine Idee? Ich freue mich über
-[Issues](https://github.com/macpo-homelab/ha-apps/issues) und Pull Requests. Sicherheitslücken bitte vertraulich über
-„Report a vulnerability“ im jeweiligen Repository melden.
+[Issues](https://github.com/macpo-homelab/ha-apps/issues) und Pull Requests. Sicherheitslücken bitte vertraulich über „Report a vulnerability“ im jeweiligen Repository melden.
 
-#### ☕ Unterstützen
+#### Unterstützung
 
-Wenn dir ein Projekt Zeit oder Nerven spart, freue ich mich über eine Unterstützung über
-[GitHub Sponsors](https://github.com/sponsors/macpo). Ein ⭐ für das Repository hilft ebenfalls.
+Wenn es Dir gefällt, lass ein ⭐ für das Repository da...
+
+<p align="center">
+  <b>Wenn dir ein Projekt Zeit oder Nerven spart, unterstütze mich!</b><br><br>
+  <a href="https://github.com/sponsors/macpo">
+    <img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.buymeacoffee.com/macpo">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee">
+  </a>
+</p>
 
 ---
 
-<sub>Die Projekte stehen, soweit nicht anders angegeben, unter der MIT-Lizenz. Sie sind unabhängig und nicht mit
-Shelly Group, Nabu Casa / Home Assistant oder Deciso / OPNsense verbunden. Alle Marken gehören ihren Inhabern.</sub>
+<sub>Die Projekte stehen, soweit nicht anders angegeben, unter der MIT-Lizenz. Sie sind unabhängig und nicht mit Shelly Group, Nabu Casa / Home Assistant oder Deciso / OPNsense verbunden. Alle Marken gehören ihren Inhabern.</sub>
