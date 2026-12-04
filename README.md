@@ -23,12 +23,11 @@ Fertige Automationen zum Importieren mit einem Klick findest du in
 Fehler gefunden oder eine Idee? Ich freue mich über
 [Issues](https://github.com/macpo-homelab/ha-apps/issues) und Pull Requests. Sicherheitslücken bitte vertraulich über „Report a vulnerability“ im jeweiligen Repository melden.
 
-#### Unterstützung
+### Unterstützung
 
-Wenn es Dir gefällt, lass ein ⭐ für das Repository da...
+Wenn es Dir gefällt und/oder Zeit oder Nerve erspart hat, lass gerne ein ⭐ für das Repository da und unterstütze mich...
 
 <p align="center">
-  <b>Wenn dir ein Projekt Zeit oder Nerven spart, unterstütze mich!</b><br><br>
   <a href="https://github.com/sponsors/macpo">
     <img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors">
   </a>
@@ -41,3 +40,5 @@ Wenn es Dir gefällt, lass ein ⭐ für das Repository da...
 ---
 
 <sub>Die Projekte stehen, soweit nicht anders angegeben, unter der MIT-Lizenz. Sie sind unabhängig und nicht mit Shelly Group, Nabu Casa / Home Assistant oder Deciso / OPNsense verbunden. Alle Marken gehören ihren Inhabern.</sub>
+
+<p align="center"><sub>Mit ☕ und viel YAML gebaut in meinem Homelab.</sub></p>
