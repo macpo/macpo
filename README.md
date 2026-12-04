@@ -37,8 +37,8 @@ Wenn es Dir gefällt und/oder Zeit oder Nerve erspart hat, lass gerne ein ⭐ f�
   </a>
 </p>
 
+<p align="center"><sub>Mit ☕ und viel YAML gebaut in meinem Homelab.</sub></p>
+
 ---
 
 <sub>Die Projekte stehen, soweit nicht anders angegeben, unter der MIT-Lizenz. Sie sind unabhängig und nicht mit Shelly Group, Nabu Casa / Home Assistant oder Deciso / OPNsense verbunden. Alle Marken gehören ihren Inhabern.</sub>
-
-<p align="center"><sub>Mit ☕ und viel YAML gebaut in meinem Homelab.</sub></p>
